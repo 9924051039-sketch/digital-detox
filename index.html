@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Detox Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+    <h2>Digital Detox</h2>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#problems">Problems</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#habits">Habits</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#challenge">Challenge</a></li>
+    </ul>
+</nav>
+
+
+<!-- Hero Section -->
+
+<section id="hero" class="hero">
+
+    <h1>Take a Break From Screens</h1>
+    <p>Improve your life with Digital Detox</p>
+    <button onclick="startChallenge()">Start Detox</button>
+
+</section>
+
+
+<!-- Problems -->
+
+<section id="problems">
+
+    <h2>Screen Time Problems</h2>
+
+    <div class="card-container">
+
+        <div class="card">Poor Sleep</div>
+        <div class="card">Eye Strain</div>
+        <div class="card">Low Productivity</div>
+        <div class="card">Stress & Anxiety</div>
+
+    </div>
+
+</section>
+
+
+<!-- Tips -->
+
+<section id="tips">
+
+    <h2>Digital Detox Tips</h2>
+
+    <div class="card-container">
+
+        <div class="card">No phone before sleep</div>
+        <div class="card">Limit social media</div>
+        <div class="card">Go outside</div>
+        <div class="card">Use screen timer</div>
+
+    </div>
+
+</section>
+
+
+<!-- Habits -->
+
+<section id="habits">
+
+    <h2>Daily Habits</h2>
+
+    <div class="card-container">
+
+        <div class="card habit" onclick="selectHabit(this)">Reading</div>
+        <div class="card habit" onclick="selectHabit(this)">Exercise</div>
+        <div class="card habit" onclick="selectHabit(this)">Meditation</div>
+        <div class="card habit" onclick="selectHabit(this)">Family Time</div>
+
+    </div>
+
+</section>
+
+
+<!-- Benefits -->
+
+<section id="benefits">
+
+    <h2>Benefits</h2>
+
+    <div class="card-container">
+
+        <div class="card">Better Sleep</div>
+        <div class="card">More Focus</div>
+        <div class="card">Less Stress</div>
+        <div class="card">More Free Time</div>
+
+    </div>
+
+</section>
+
+
+<!-- Stories -->
+
+<section id="stories">
+
+    <h2>Success Stories</h2>
+
+    <div class="card-container">
+
+        <div class="card">"I reduced screen time and feel happy"</div>
+        <div class="card">"Now I sleep better"</div>
+        <div class="card">"More productive than before"</div>
+
+    </div>
+
+</section>
+
+
+<!-- Challenge -->
+
+<section id="challenge">
+
+    <h2>Digital Detox Challenge</h2>
+
+    <p id="timer">00</p>
+
+    <button onclick="startTimer()">Start 10 sec demo</button>
+
+</section>
+
+
+<footer>
+
+    <p>Digital Detox Awareness Website</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
